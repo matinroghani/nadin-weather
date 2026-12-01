@@ -1,0 +1,39 @@
+{
+  "login": {
+    "title": "Anmeldung",
+    "name": "Name",
+    "placeholder": "Geben Sie Ihren Namen ein.",
+    "required": "Bitte geben Sie Ihren Namen ein!",
+    "submit": "Anmelden"
+  },
+  "language": {
+    "label": "Sprache",
+    "english": "Englisch",
+    "persian": "Persisch",
+    "german": "Deutsch"
+  },
+  "header": {
+    "title": "Wetterübersicht"
+  },
+  "location": {
+    "label": "Standort suchen",
+    "placeholder": "Nach einer Stadt suchen",
+    "minCharacters": "Geben Sie mindestens 2 Zeichen ein",
+    "noResults": "Keine Städte gefunden",
+    "loading": "Suche läuft...",
+    "searchError": "Städte konnten nicht gesucht werden"
+  },
+  "settings": {
+    "label": "Einstellungen",
+    "theme": "Darstellung",
+    "logout": "Abmelden"
+  },
+  "theme": {
+    "light": "Hell",
+    "dark": "Dunkel"
+  },
+  "footer": {
+    "rights": "Alle Rechte dieser Website sind Eigentum der Nadin Sadr Aria Engineering Company.",
+    "contact": "Kontakt"
+  }
+}
