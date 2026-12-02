@@ -45,7 +45,7 @@ export default function ThemeProvider({
     <CacheProvider value={cache}>
       <MuiThemeProvider
         theme={theme}
-        defaultMode="light"
+        defaultMode="dark"
         disableTransitionOnChange
       >
         <CssBaseline />

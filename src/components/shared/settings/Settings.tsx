@@ -128,7 +128,7 @@ export default function Settings() {
             variant="text"
             color="inherit"
             onClick={logout}
-            sx={{ textTransform: "none", justifyContent: "flex-start" }}
+            sx={{ textTransform: "none", justifyContent: "flex-start", fontSize:"16px" }}
           >
             {t("settings.logout")}
           </MainButton>

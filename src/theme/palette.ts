@@ -44,9 +44,13 @@ export const lightPalette = {
     secondary: "#526B80",
   },
 
-  gray: {
+  dashboard: {
     200: "#E1E9EE",
-    300:"#CDD9E0"
+    300: "#CDD9E0",
+    700: "#3D4852",
+  },
+  layouts: {
+    main: "linear-gradient(90deg, #F3FAFE 0%, rgba(204, 221, 221, 0.619608) 51%, #F3FAFE 100%)",
   },
 };
 
@@ -93,5 +97,13 @@ export const darkPalette = {
 
   text: {
     primary: "#F3F4F7",
+  },
+  dashboard: {
+    200: "#292F45",
+    300: "#3F4861",
+    700: "#3D4852",
+  },
+  layouts: {
+    main: "linear-gradient(90deg, #292F45 0%, #3F4861 50.5%, #151D32 98%)",
   },
 };

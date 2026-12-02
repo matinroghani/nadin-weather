@@ -1,6 +1,8 @@
 import { Box, Typography } from "@mui/material";
+
 import ForecastCard from "./ForecastCard";
 import useDrag from "../../../../hooks/useDrag";
+import { useTranslation } from "react-i18next";
 
 export interface ForecastDay {
   date: string;
@@ -15,17 +17,19 @@ interface ForecastProps {
 
 export default function Forecast({ days }: ForecastProps) {
   const { sliderRef, isDragging, dragHandlers } = useDrag();
+  const { t } = useTranslation();
 
   return (
     <Box
       sx={{
-        bgcolor: "gray.200",
+        bgcolor: "dashboard.200",
         borderRadius: 6,
         boxShadow: "0px 6px 5px 1px #00000026",
-        p: 2,
-        pr:0,
+        p: 3,
+        pr: 0,
         width: "100%",
         minWidth: 0,
+        boxSizing: "border-box",
         overflow: "hidden",
       }}
     >
@@ -36,7 +40,7 @@ export default function Forecast({ days }: ForecastProps) {
           mb: 4,
         }}
       >
-        2 Weeks Forecast
+        {t("forecast.title")}
       </Typography>
 
       <Box
@@ -46,7 +50,7 @@ export default function Forecast({ days }: ForecastProps) {
           display: "flex",
           flexWrap: "nowrap",
           alignItems: "stretch",
-          gap: 2,
+          gap: 3,
 
           overflowX: "auto",
           overflowY: "hidden",

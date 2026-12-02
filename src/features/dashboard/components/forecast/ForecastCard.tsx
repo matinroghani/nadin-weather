@@ -17,7 +17,7 @@ export default function ForecastCard({
     <Card
       elevation={0}
       sx={{
-        bgcolor: "gray.300",
+        bgcolor: "dashboard.300",
         borderRadius: 6,
         width: "100%",
         height: "100%",
@@ -29,9 +29,9 @@ export default function ForecastCard({
           flexDirection: "column",
           alignItems: "center",
           gap: 5,
-          py:6,
+          py: 4,
           "&:last-child": {
-            pb: 6,
+            pb: 4,
           },
         }}
       >
@@ -45,7 +45,7 @@ export default function ForecastCard({
           <Typography
             sx={{
               fontWeight: 900,
-              fontSize:"18px"
+              fontSize: "18px",
             }}
           >
             {dayLabel}

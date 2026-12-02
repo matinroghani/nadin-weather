@@ -1,3 +1,4 @@
+
 import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 
@@ -12,5 +13,5 @@ export default function LanguageSettings() {
     document.documentElement.dir = direction;
   }, [i18n.resolvedLanguage]);
 
-  return null
+  return null;
 }

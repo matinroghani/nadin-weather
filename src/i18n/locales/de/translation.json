@@ -21,7 +21,19 @@
     "minCharacters": "Geben Sie mindestens 2 Zeichen ein",
     "noResults": "Keine Städte gefunden",
     "loading": "Suche läuft...",
-    "searchError": "Städte konnten nicht gesucht werden"
+    "searchError": "Städte konnten nicht gesucht werden",
+    "selectCityTitle": "Stadt auswählen",
+    "selectCityDescription": "Wählen Sie einen Ort aus, um das aktuelle Wetter, die Wettervorhersage und Temperaturinformationen anzuzeigen."
+  },
+  "weather": {
+    "averageMonthlyTemperature": "Durchschnittliche Monatstemperatur",
+    "temperature": "Temperatur (°C)",
+    "noHistoricalData": "Keine historischen Temperaturdaten verfügbar",
+    "historicalError": "Historische Wetterdaten konnten nicht geladen werden",
+    "temperatureUnit": "° C",
+    "highLow": "Hoch: {{high}}° Tief: {{low}}°",
+    "feelsLike": "Gefühlt {{temp}}°",
+    "currentWeatherAria": "Aktuelles Wetter"
   },
   "settings": {
     "label": "Einstellungen",
@@ -33,7 +45,40 @@
     "dark": "Dunkel"
   },
   "footer": {
-    "rights": "Alle Rechte dieser Website sind Eigentum der Nadin Sadr Aria Engineering Company.",
+    "rights": "Alle Rechte dieser Website liegen bei der Nadin Sadr Aria Engineering Company.",
     "contact": "Kontakt"
+  },
+  "forecast": {
+    "title": "14-Tage-Vorhersage"
+  },
+  "weatherConditions": {
+    "0": "Klarer Himmel",
+    "1": "Überwiegend klar",
+    "2": "Teilweise bewölkt",
+    "3": "Bewölkt",
+    "45": "Nebel",
+    "48": "Reifnebel",
+    "51": "Leichter Nieselregen",
+    "53": "Mäßiger Nieselregen",
+    "55": "Dichter Nieselregen",
+    "56": "Gefrierender Nieselregen",
+    "57": "Dichter gefrierender Nieselregen",
+    "61": "Leichter Regen",
+    "63": "Mäßiger Regen",
+    "65": "Starker Regen",
+    "66": "Gefrierender Regen",
+    "67": "Starker gefrierender Regen",
+    "71": "Leichter Schneefall",
+    "73": "Mäßiger Schneefall",
+    "75": "Starker Schneefall",
+    "77": "Schneegriesel",
+    "80": "Leichte Regenschauer",
+    "81": "Mäßige Regenschauer",
+    "82": "Heftige Regenschauer",
+    "85": "Leichte Schneeschauer",
+    "86": "Starke Schneeschauer",
+    "95": "Gewitter",
+    "96": "Gewitter mit leichtem Hagel",
+    "99": "Gewitter mit starkem Hagel"
   }
 }

@@ -60,7 +60,7 @@ export default function Footer() {
         flexWrap: "wrap",
         gap: 2,
         p:2,
-        bgcolor: "background.paper",
+        background: "var(--mui-palette-layouts-main)",
         boxShadow: "0px -4px 10px -2px #00000026",
       }}
     >
@@ -81,6 +81,7 @@ export default function Footer() {
             objectFit: "contain",
             flexShrink: 0,
           }}
+          isAnimated={false}
         />
 
         <Typography variant="body2" sx={{ fontSize: 14 }}>

@@ -14,7 +14,7 @@ export default function Header() {
       position="static"
       elevation={0}
       sx={{
-        bgcolor: "background.paper",
+        background: "var(--mui-palette-layouts-main)",
         color: "text.primary",
         boxShadow: "0px 4px 10px 0px #00000026",
       }}
@@ -43,6 +43,7 @@ export default function Header() {
               height: 60,
               objectFit: "contain",
             }}
+            isAnimated={false}
           />
 
           <Typography variant="subtitle1">{t("header.title")}</Typography>

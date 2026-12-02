@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 
 import useDashboard from "./useDashboard";
@@ -30,28 +29,20 @@ export default function useWeather() {
   const cityId = selectedCity?.id;
 
   const cityKey =
-    cityId !== undefined &&
-    latitude !== undefined &&
-    longitude !== undefined
+    cityId !== undefined && latitude !== undefined && longitude !== undefined
       ? `${cityId}:${latitude}:${longitude}`
       : null;
 
-  const [requestState, setRequestState] =
-    useState<WeatherRequestState>({
-      cityKey: null,
-      status: "idle",
-    });
+  const [requestState, setRequestState] = useState<WeatherRequestState>({
+    cityKey: null,
+    status: "idle",
+  });
 
   useEffect(() => {
-    if (
-      cityKey === null ||
-      latitude === undefined ||
-      longitude === undefined
-    ) {
+    if (cityKey === null || latitude === undefined || longitude === undefined) {
       return;
     }
 
-    // Store narrowed values in explicitly typed constants.
     const requestCityKey: string = cityKey;
     const requestLatitude: number = latitude;
     const requestLongitude: number = longitude;
@@ -96,8 +87,7 @@ export default function useWeather() {
     };
   }, [cityKey, latitude, longitude]);
 
-  const isCurrentRequest =
-    cityKey !== null && requestState.cityKey === cityKey;
+  const isCurrentRequest = cityKey !== null && requestState.cityKey === cityKey;
 
   const weather =
     isCurrentRequest && requestState.status === "success"
@@ -109,8 +99,7 @@ export default function useWeather() {
       ? requestState.error
       : null;
 
-  const loading =
-    cityKey !== null && !isCurrentRequest;
+  const loading = cityKey !== null && !isCurrentRequest;
 
   return {
     weather,

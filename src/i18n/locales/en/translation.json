@@ -1,6 +1,6 @@
 {
   "login": {
-    "title": "Login",
+    "title": "Sign in",
     "name": "Name",
     "placeholder": "Enter your name.",
     "required": "Please enter your name!",
@@ -13,20 +13,32 @@
     "german": "German"
   },
   "header": {
-    "title": "Weather Overview"
+    "title": "Weather Dashboard"
   },
   "location": {
-    "label": "Search Location",
+    "label": "Search your Location",
     "placeholder": "Search for a city",
     "minCharacters": "Type at least 2 characters",
     "noResults": "No cities found",
     "loading": "Searching...",
-    "searchError": "Unable to search cities"
+    "searchError": "Unable to search cities",
+    "selectCityTitle": "Select a city",
+    "selectCityDescription": "Choose a location to see current weather, forecasts and temperature information."
+  },
+  "weather": {
+    "averageMonthlyTemperature": "Average Monthly Temperature",
+    "temperature": "Temperature (°C)",
+    "noHistoricalData": "No historical temperature data available",
+    "historicalError": "Unable to load historical weather data",
+    "temperatureUnit": "° C",
+    "highLow": "High: {{high}}° Low: {{low}}°",
+    "feelsLike": "Feels Like {{temp}}°",
+    "currentWeatherAria": "Current weather"
   },
   "settings": {
     "label": "Settings",
-    "theme": "Appearance",
-    "logout": "Log out"
+    "theme": "Mode",
+    "logout": "Exit"
   },
   "theme": {
     "light": "Light",
@@ -35,5 +47,38 @@
   "footer": {
     "rights": "All rights to this website belong to Nadin Sadr Aria Engineering Company.",
     "contact": "Contact"
+  },
+  "forecast": {
+    "title": "2 Weeks Forecast"
+  },
+  "weatherConditions": {
+    "0": "Clear sky",
+    "1": "Mainly clear",
+    "2": "Partly cloudy",
+    "3": "Cloudy",
+    "45": "Fog",
+    "48": "Depositing rime fog",
+    "51": "Light drizzle",
+    "53": "Moderate drizzle",
+    "55": "Dense drizzle",
+    "56": "Freezing drizzle",
+    "57": "Dense freezing drizzle",
+    "61": "Slight rain",
+    "63": "Moderate rain",
+    "65": "Heavy rain",
+    "66": "Freezing rain",
+    "67": "Heavy freezing rain",
+    "71": "Slight snowfall",
+    "73": "Moderate snowfall",
+    "75": "Heavy snowfall",
+    "77": "Snow grains",
+    "80": "Slight rain showers",
+    "81": "Moderate rain showers",
+    "82": "Violent rain showers",
+    "85": "Slight snow showers",
+    "86": "Heavy snow showers",
+    "95": "Thunderstorm",
+    "96": "Thunderstorm with slight hail",
+    "99": "Thunderstorm with heavy hail"
   }
 }

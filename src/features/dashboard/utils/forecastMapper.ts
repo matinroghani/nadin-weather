@@ -1,11 +1,11 @@
-
 import type { ForecastDay } from "../types/forecastDay";
 import type { DailyForecastResponse } from "../types/weatherType";
+
+import { getWeatherImage } from "./getWeatherImage";
 
 export function mapForecastToDays(
   daily: DailyForecastResponse,
   locale: string,
-  fallbackImage: string,
 ): ForecastDay[] {
   return daily.time.flatMap((date, index) => {
     const temperature = daily.temperature_2m_max[index];
@@ -24,7 +24,7 @@ export function mapForecastToDays(
         date,
         dayLabel,
         temperature,
-        weatherImage: fallbackImage,
+        weatherImage: getWeatherImage(temperature),
       },
     ];
   });
