@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { Alert, Box, CircularProgress } from "@mui/material";
 import { useTranslation } from "react-i18next";
 
@@ -7,12 +8,16 @@ import useHistoricalWeather from "../../features/dashboard/hooks/useHistoricalWe
 
 import CurrentWeather from "../../features/dashboard/components/currentWeather/CurrentWeather";
 import Forecast from "../../features/dashboard/components/forecast/Forecast";
-import MonthlyTemperature from "../../features/dashboard/components/monthlyTemperature/MonthlyTemperature";
+import NoCitySelected from "../../features/dashboard/components/NoCitySelected";
 
 import { mapCurrentWeather } from "../../features/dashboard/utils/currentWeatherMapper";
 import { mapForecastToDays } from "../../features/dashboard/utils/forecastMapper";
 import { mapDailyToMonthlyAverages } from "../../features/dashboard/utils/monthlyTemperatureMapper";
-import NoCitySelected from "../../features/dashboard/components/NoCitySelected";
+
+const MonthlyTemperature = lazy(
+  () =>
+    import("../../features/dashboard/components/monthlyTemperature/MonthlyTemperature"),
+);
 
 export default function DashboardPage() {
   const { t, i18n } = useTranslation();
@@ -49,7 +54,6 @@ export default function DashboardPage() {
     );
   }
 
-  // Prepared weather data
   const currentWeather = mapCurrentWeather(weather, selectedCity, locale);
 
   const forecastDays = mapForecastToDays(weather.daily, locale);
@@ -135,7 +139,24 @@ export default function DashboardPage() {
               )}
             </Alert>
           ) : (
-            <MonthlyTemperature data={monthlyTemperatureData} />
+            <Suspense
+              fallback={
+                <Box
+                  sx={{
+                    display: "grid",
+                    placeItems: "center",
+                    width: "100%",
+                    minHeight: 200,
+                    bgcolor: "dashboard.200",
+                    borderRadius: 4,
+                  }}
+                >
+                  <CircularProgress />
+                </Box>
+              }
+            >
+              <MonthlyTemperature data={monthlyTemperatureData} />
+            </Suspense>
           )}
         </Box>
       </Box>
